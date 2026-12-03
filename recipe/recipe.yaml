@@ -1,5 +1,5 @@
 context:
-  version: "0.37.0"
+  version: "0.37.2"
 
 package:
   name: sendme
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/n0-computer/sendme/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: bbde0e324ffcb4c2fae6d8dd3af2c8191796be2d34bd40f354692c44eea5e9cf
+  sha256: f1ec240bf1849a148a379c1830daa5e9e2792b424516d001803fab7268821e63
 
 build:
   number: 0
